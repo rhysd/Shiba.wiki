@@ -1,0 +1,17 @@
+## Refactoring view with React.js
+
+### Use [rework](https://github.com/wooorm/remark) and [rework-react](https://github.com/mapbox/remark-react)
+
+because currently Shiba re-renders whole preview when the document is updated.  If introducint rework-react, the document will be compiled to React component and Virtual DOM's differential rendering is available.
+
+As the second reason, rework provides plugin architecture where it is possible to modify markdown's AST.  I can replace ':foo:' emojis with images, add saerch highlights and make outline (remark-toc may be useful).
+
+At last, auto scrolling feature may be possible.  Shiba might be able to know where the document is modified by Virtual DOM's differential update.
+
+## Refactoring directories/files watcher
+
+When there are many targets to watch, process may use the CPU harder.  So watching paths is performed in main process not to prevent renderer.  Currently Shiba can only one path at once,  but it should watch multiple paths at once for tabs UI.
+
+## Add Tab UI
+
+## Rethink file chooser
