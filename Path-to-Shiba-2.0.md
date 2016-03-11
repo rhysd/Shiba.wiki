@@ -21,3 +21,5 @@ When there are many targets to watch, process may use the CPU harder.  So watchi
 ## Use proof reading linter instead of markdown linter
 
 - [proselint](https://github.com/amperser/proselint) 
+- [redpen](https://github.com/redpen-cc/redpen/)
+- Should it allow multiple linters? (e.g. using markdown linter, proof reading linter at the same time)
