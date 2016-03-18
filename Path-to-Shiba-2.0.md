@@ -22,4 +22,5 @@ When there are many targets to watch, process may use the CPU harder.  So watchi
 
 - [proselint](https://github.com/amperser/proselint) 
 - [redpen](https://github.com/redpen-cc/redpen/)
+- [textlint](https://github.com/textlint/textlint) (it supports HTML. it means that we can check generated HTML directly)
 - Should it allow multiple linters? (e.g. using markdown linter, proof reading linter at the same time)
