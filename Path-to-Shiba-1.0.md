@@ -3,3 +3,4 @@
 - [x] Task list
 - [ ] [search in page](https://github.com/atom/electron/blob/master/docs/api/web-contents.md#webcontentsfindinpagetext-options) feature using [found-in-page event](https://github.com/atom/electron/blob/master/docs/api/web-contents.md#event-found-in-page)
 - [ ] Replace 'open in external' hack with marked renderer customization
+- [ ] Fix the menu panel on scrolling the preview area.
