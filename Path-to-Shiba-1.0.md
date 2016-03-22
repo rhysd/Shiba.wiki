@@ -4,5 +4,7 @@
 - [x] [Search in page](https://github.com/atom/electron/blob/master/docs/api/web-contents.md#webcontentsfindinpagetext-options) feature using [found-in-page event](https://github.com/atom/electron/blob/master/docs/api/web-contents.md#event-found-in-page)
 - [ ] Replace 'open in external' hack with marked renderer customization
 - [x] Fix the menu panel on scrolling the preview area.
-- [ ] Move menu panel to the left and enable to hide title bar
-- [ ] Detect Electron version
+- [x] Move menu panel to the left and enable to hide title bar
+- [x] Detect Electron version
+- [ ] Enable to specify code block theme
+- [ ] Enable to specify Markdown CSS (default: `github-markdown-css`)
