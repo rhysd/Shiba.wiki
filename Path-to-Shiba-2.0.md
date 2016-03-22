@@ -16,10 +16,6 @@ When there are many targets to watch, process may use the CPU harder.  So watchi
 
 ## Add Tab UI
 
-## Rethink file chooser
-
-- Use Electron native dialog
-
 ## Use proof reading linter instead of markdown linter
 
 - [proselint](https://github.com/amperser/proselint) 
