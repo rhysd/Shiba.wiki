@@ -5,3 +5,4 @@
 - [ ] Replace 'open in external' hack with marked renderer customization
 - [x] Fix the menu panel on scrolling the preview area.
 - [ ] Move menu panel to the left and enable to hide title bar
+- [ ] Detect Electron version
