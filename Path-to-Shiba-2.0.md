@@ -1,5 +1,7 @@
 ## Refactoring view with React.js
 
+With writing tests for each component using shallow rendering.
+
 ## Use [remark](https://github.com/wooorm/remark) and [remark-react](https://github.com/mapbox/remark-react)
 
 because currently Shiba re-renders whole preview when the document is updated.  If introducint rework-react, the document will be compiled to React component and Virtual DOM's differential rendering is available.
