@@ -9,3 +9,4 @@
 - [ ] Enable to specify code block theme
 - [ ] Enable to specify Markdown CSS (default: `github-markdown-css`)
 - [ ] File update notification using HTML5 notification API
+- [ ] Font size configuration
