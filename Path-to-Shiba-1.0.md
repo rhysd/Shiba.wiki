@@ -10,3 +10,4 @@
 - [ ] Enable to specify Markdown CSS (default: `github-markdown-css`)
 - [ ] ~~File update notification using HTML5 notification API~~
 - [x] Font size configuration
+- [ ] Add tooltip to markdown links
