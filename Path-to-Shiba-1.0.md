@@ -11,5 +11,5 @@
 - [ ] ~~File update notification using HTML5 notification API~~
 - [x] Font size configuration
 - [x] Add tooltip to markdown links
-- [ ] Table of Contents
+- [x] Table of Contents
 - [ ] Rotate 'reload' icon on update
