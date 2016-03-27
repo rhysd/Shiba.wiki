@@ -12,4 +12,4 @@
 - [x] Font size configuration
 - [x] Add tooltip to markdown links
 - [x] Table of Contents
-- [ ] Rotate 'reload' icon on update
+- [x] Rotate 'reload' icon on update
