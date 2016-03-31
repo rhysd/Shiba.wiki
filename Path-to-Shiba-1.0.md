@@ -6,8 +6,8 @@
 - [x] Fix the menu panel on scrolling the preview area.
 - [x] Move menu panel to the left and enable to hide title bar
 - [x] Detect Electron version
-- [ ] Enable to specify code block theme
-- [ ] Enable to specify Markdown CSS (default: `github-markdown-css`)
+- [x] Enable to specify code block theme
+- [x] Enable to specify Markdown CSS (default: `github-markdown-css`)
 - [ ] ~~File update notification using HTML5 notification API~~
 - [x] Font size configuration
 - [x] Add tooltip to markdown links
