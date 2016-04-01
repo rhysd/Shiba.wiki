@@ -14,3 +14,4 @@
 - [x] Table of Contents
 - [x] Rotate 'reload' icon on update
 - [ ] Optimize start loading time (especially `mermaid.min.js` looks slow)
+- [ ] Read from stdin
