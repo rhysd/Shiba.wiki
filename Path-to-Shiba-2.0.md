@@ -23,4 +23,12 @@ When there are many targets to watch, process may use the CPU harder.  So watchi
 - [textlint](https://github.com/textlint/textlint) (it supports HTML. it means that we can check generated HTML directly)
 - Should it allow multiple linters? (e.g. using markdown linter, proof reading linter at the same time)
 
+## Web API
+
+- Send a document to update preview without saving a file
+  - Whole document
+  - Diff format
+- Quit app from other applications
+- Change a path to watch
+
 ## Read from stdin
